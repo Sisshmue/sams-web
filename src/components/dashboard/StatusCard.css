@@ -1,0 +1,39 @@
+.status-cards-container {
+    display: flex;
+    gap: 20px;
+}
+
+.status-card {
+    border: 1.5px solid var(--border-color);
+    padding: 1.5rem;
+    border-radius: 12px;
+    width: 200px;
+}
+
+.status-value {
+    margin-top: 16px;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.status-label {
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.compare-value {
+    margin-top: 12px;
+    font-size: 10.5px;
+}
+
+.status-icon-container {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+}
