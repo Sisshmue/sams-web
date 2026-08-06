@@ -1,4 +1,6 @@
 import { NavLink } from 'react-router-dom';
+import DashboardIcon from '../assets/icons/dashboard.png';
+import InventoryIcon from '../assets/icons/inventory.png';
 
 export default function Layout({ children }) {
     return (
@@ -7,12 +9,15 @@ export default function Layout({ children }) {
             <aside className="sidebar">
                 <div className="sidebar-logo">
                     {/* A modern geometric SVG cube logo */}
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#03468d" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
                         <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
                         <line x1="12" y1="22.08" x2="12" y2="12" />
                     </svg>
-                    <span>SAMS <strong>Portal</strong></span>
+                    <div className="sams-title">
+                        <span>SAMS <strong>Portal</strong></span>
+                        <span className="sams-subtitle">Asset Intelligence</span>
+                    </div>
                 </div>
 
                 <nav>
@@ -24,7 +29,7 @@ export default function Layout({ children }) {
                                 className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
                                 end
                             >
-                                <span className="nav-icon">📊</span>
+                                <img src={DashboardIcon} className="nav-icon" />
                                 Dashboard
                             </NavLink>
                         </li>
@@ -33,7 +38,7 @@ export default function Layout({ children }) {
                                 to="/inventory"
                                 className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
                             >
-                                <span className="nav-icon">📦</span>
+                                <img src={InventoryIcon} className="nav-icon" />
                                 Inventory
                             </NavLink>
                         </li>

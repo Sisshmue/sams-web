@@ -1,9 +1,11 @@
 import React from 'react';
+import DashboardHeader from '../components/DashboardHeader';
 
 export default function Dashboard() {
     return (
         <div>
-            <h1>Dashboard</h1>
+
+            <DashboardHeader />
             <p className="subtitle">Overview of company assets and operations.</p>
 
             <div className="glass-card" style={{ padding: '2rem', textAlign: 'center' }}>
