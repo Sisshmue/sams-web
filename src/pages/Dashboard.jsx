@@ -1,8 +1,9 @@
 import StatusCard from '../components/dashboard/StatusCard';
 import DashboardHeader from '../components/dashboard/DashboardHeader';
 import '../components/dashboard/StatusCard.css';
-import React, { useContext } from 'react';
+import { useContext } from 'react';
 import { AssetContext } from '../context/AssetContext';
+import AssetsChart from '../components/dashboard/AssetsChart';
 
 export default function Dashboard() {
     const { assets, loading, error } = useContext(AssetContext);
@@ -78,6 +79,7 @@ export default function Dashboard() {
                     iconSvg={<svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="40px" fill="#00488d"><path d="M446.67-386.67V-760h66.66v373.33h-66.66Zm0 186.67v-66.67h66.66V-200h-66.66Z" /></svg>}
                 />
             </div>
+            <AssetsChart assets={assets} />
         </div>
     );
 }

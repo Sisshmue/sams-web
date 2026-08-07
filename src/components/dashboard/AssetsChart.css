@@ -1,0 +1,90 @@
+.assets-chart-card {
+    width: 280px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e5e7eb;
+    font-family: sans-serif;
+}
+
+.assets-chart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.assets-chart-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+    color: #111827;
+}
+
+.assets-chart-link {
+    font-size: 14px;
+    color: #004791;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.assets-chart-wrapper {
+    position: relative;
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.assets-chart-center-text-container {
+    position: absolute;
+    text-align: center;
+    pointer-events: none;
+}
+
+.assets-chart-total-number {
+    display: block;
+    font-size: 28px;
+    font-weight: bold;
+    color: #111827;
+    line-height: 1.1;
+}
+
+.assets-chart-total-label {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.assets-chart-legend-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 8px;
+    margin-top: 10px;
+}
+
+.assets-chart-legend-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.assets-chart-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.assets-chart-legend-name {
+    font-size: 13px;
+    color: #374151;
+    font-weight: 500;
+}
+
+.assets-chart-legend-value {
+    font-size: 14px;
+    font-weight: bold;
+    color: #111827;
+}

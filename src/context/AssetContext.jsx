@@ -1,4 +1,6 @@
-import React, { createContext, useState, useEffect, useCallback } from 'react';
+/* eslint-disable react-refresh/only-export-components */
+/* eslint-disable react-hooks/set-state-in-effect */
+import { createContext, useState, useEffect, useCallback } from 'react';
 import { api } from '../services/api';
 
 export const AssetContext = createContext();

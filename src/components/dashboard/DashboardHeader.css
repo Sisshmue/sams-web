@@ -7,9 +7,29 @@
 }
 
 .header-container {
+    position: sticky;
+    top: -1.5rem;
+    /* Sticks flush to the top, offsetting the parent's padding */
+    z-index: 1000;
+
+    /* Solid background color to cover scrolling content behind it */
+    background-color: #faf9ff;
+
+    /* 1. Pull the header edges to the screen borders using negative margins */
+    margin-top: -1.5rem;
+    margin-left: -1.5rem;
+    margin-right: -1.5rem;
+    margin-bottom: 1.5rem;
+
+    /* 2. Re-apply the padding internally so contents don't touch the screen borders */
+    padding-top: 3.2rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    padding-bottom: 2rem;
     border-bottom: 2px solid var(--border-color);
-    margin-bottom: 8px;
 }
+
+
 
 .dashboard-header-icon {
     width: 30px;
